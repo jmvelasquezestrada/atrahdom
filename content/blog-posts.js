@@ -1,5 +1,32 @@
 window.ATRAHDOM_BLOG = [
 {
+  "slug": "balance-legislativo-2026",
+  "title": "Balance legislativo 2026: Mientras el Congreso blinda privilegios económicos y pagos a expatrulleros, los derechos de las mujeres siguen esperando",
+  "publication_date": "2026-11-25T00:00:00-06:00",
+  "internal_author": "ATRAHDOM",
+  "editorial_type": "Posicionamiento",
+  "categories": [
+    "Blog",
+    "Posicionamiento",
+    "Derechos laborales",
+    "Derechos de las mujeres",
+    "Guatemala"
+  ],
+  "tags": [
+    "25 de noviembre",
+    "Congreso de la República",
+    "derechos de las mujeres",
+    "Convenio 189",
+    "Convenio 190",
+    "CAIMUS",
+    "PRECAPI"
+  ],
+  "featured_image": "assets/images/balance-legislativo-2026.png",
+  "excerpt_html": "<p>En el marco del 25 de noviembre, Día Internacional de la Eliminación de la Violencia contra la Mujer, ATRAHDOM examina la producción legislativa de 2026:...</p>",
+  "content_file": "content/posts/balance-legislativo-2026.html",
+  "local_route": "/blog/balance-legislativo-2026/"
+},
+{
   "slug": "justicia-climatica-escazu",
   "title": "Justicia climática y el escudo de Escazú: ¿Por qué la protección de defensoras es clave para el futuro de Guatemala en el marco de la COP31?",
   "publication_date": "2026-11-23T00:00:00-06:00",
