@@ -3,6 +3,7 @@
   "source_workbook": "INVENTARIO CENDOC-COMUNICADOS.xlsx",
   "source_sheet": "ACTUALIZACION",
   "communication_slugs": [
+    "dia-derechos-humanos-2026",
     "comunicado-ante-las-mentiras-del-mintrab-en-la-358-reunion-del-consejo-de-administracion-de-la-oit",
     "conmemoracion-del-dia-internacional-de-los-cuidados-2026",
     "comunicado-20-de-octubre-de-2026",
@@ -48,7 +49,8 @@
   "communication_omit_social_image_slugs": [
     "conmemoracion-del-dia-internacional-de-los-cuidados-2026",
     "comunicado-20-de-octubre-de-2026",
-    "comunicado-dia-internacional-alimentacion-2026"
+    "comunicado-dia-internacional-alimentacion-2026",
+    "dia-derechos-humanos-2026"
   ],
   "cendoc_omit_social_image_slugs": [
     "52-semanas-en-el-continente-americano",
@@ -260,7 +262,8 @@
     "comunicado-16-de-junio-de-2021-dia-internacional-del-trabajo-domestico": "16 de junio: Día Internacional del Trabajo Doméstico",
     "comunicado-30-de-marzo-dia-internacional-de-la-trabajadora-domestica": "30 de marzo: Día Internacional de la Trabajadora Doméstica",
     "pronunciamiento-del-1ro-de-mayo-2012-dia-internacional-del-trabajo": "1 de mayo de 2012: Día Internacional del Trabajo",
-    "conmemoracion-del-dia-latinoamericano-de-las-trabajadoras-del-hogar": "2019: Día Latinoamericano de las Trabajadoras del Hogar"
+    "conmemoracion-del-dia-latinoamericano-de-las-trabajadoras-del-hogar": "2019: Día Latinoamericano de las Trabajadoras del Hogar",
+    "dia-derechos-humanos-2026": "Día de los Derechos Humanos 2026"
   },
   "bibliography_overrides": {
     "comunicado-30-de-marzo-dia-latinoamericano-de-las-trabajadoras-del-hogar": {

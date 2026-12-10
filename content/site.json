@@ -263,6 +263,59 @@
   ],
   "posts": [
     {
+      "original_url": "https://www.atrahdom.org/comunicados/dia-derechos-humanos-2026/",
+      "final_url": "https://www.atrahdom.org/comunicados/dia-derechos-humanos-2026/",
+      "type": "post",
+      "title": "En el Día Internacional de los Derechos Humanos",
+      "slug": "dia-derechos-humanos-2026",
+      "publication_date": "2026-12-10",
+      "wordpress_user": "",
+      "internal_author": "",
+      "categories": [
+        "Comunicados"
+      ],
+      "tags": [
+        "derechos humanos",
+        "trabajo digno",
+        "cuidados",
+        "paz",
+        "democracia",
+        "Guatemala"
+      ],
+      "parent": "",
+      "canonical_url": "https://www.atrahdom.org/comunicados/dia-derechos-humanos-2026/",
+      "local_route": "/comunicados/dia-derechos-humanos-2026/",
+      "content_file": "content/posts/dia-derechos-humanos-2026.html",
+      "content_hash_local": "94494954137e9320639510c13cecf97b858cbe7fdb72a98328e61a27257c66f4",
+      "media_count": 1,
+      "attachment_count": 1,
+      "migration_status": "editorial",
+      "verification_status": "verified",
+      "featured_image": "",
+      "images": [],
+      "attachments": [
+        "assets/documents/dia-derechos-humanos-2026.pdf"
+      ],
+      "external_links": [],
+      "internal_links": [],
+      "editorial_metadata_reviewed": true,
+      "editorial_author": "ATRAHDOM; SITRADOM",
+      "editorial_date": "2026-12-10",
+      "editorial_citation_title": "En el Día Internacional de los Derechos Humanos: trabajo digno, cuidados, paz y democracia para Guatemala",
+      "editorial_citation_author": "Asociación de Trabajadoras del Hogar, a Domicilio y de Maquila, & Sindicato de Trabajadoras Domésticas, de Maquila Nexas y Conexas",
+      "editorial_citation_date": "2026, 10 de diciembre",
+      "editorial_citation_url": "https://www.atrahdom.org/assets/documents/dia-derechos-humanos-2026.pdf",
+      "editorial_institutions": "",
+      "editorial_identifier": null,
+      "excerpt_html": "ATRAHDOM y SITRADOM exigen trabajo digno, cuidados, paz y democracia para Guatemala en el Día Internacional de los Derechos Humanos, 10 de diciembre de 2026.",
+      "editorial_schema_author": [
+        "Asociación de Trabajadoras del Hogar, a Domicilio y de Maquila",
+        "Sindicato de Trabajadoras Domésticas, de Maquila Nexas y Conexas"
+      ],
+      "editorial_omit_social_image": true,
+      "editorial_seo_title": "Día de los Derechos Humanos 2026"
+    },
+    {
       "original_url": "https://www.atrahdom.org/comunicados/comunicado-ante-las-mentiras-del-mintrab-en-la-358-reunion-del-consejo-de-administracion-de-la-oit/",
       "final_url": "https://www.atrahdom.org/comunicados/comunicado-ante-las-mentiras-del-mintrab-en-la-358-reunion-del-consejo-de-administracion-de-la-oit/",
       "type": "post",
@@ -9516,6 +9569,7 @@
   ],
   "editorial": {
     "communication_slugs": [
+      "dia-derechos-humanos-2026",
       "comunicado-ante-las-mentiras-del-mintrab-en-la-358-reunion-del-consejo-de-administracion-de-la-oit",
       "conmemoracion-del-dia-internacional-de-los-cuidados-2026",
       "comunicado-20-de-octubre-de-2026",

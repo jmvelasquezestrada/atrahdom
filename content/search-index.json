@@ -1,8 +1,8 @@
 {
   "version": 1,
   "sources": {
-    "content/site.json": "d28911bad0c3626fbf7c650d097a1fc0e7a65319755c7ddb27e2789a7f19ae38",
-    "content/editorial-config.json": "fa128f8f13fac99273023481f280512084814f3cc3fcf40dfef3cc79d98807ca",
+    "content/site.json": "9c7b8d8ab99b937b09b68bdeaba314037c97a06ea9f4ad6b6e430d02cb17b28a",
+    "content/editorial-config.json": "ff300328a3662b0aec521b883b9972044daffc2c21750dc900c42f467353d1cf",
     "content/blog-posts.js": "da108d58b80116d70d817f5405171ad6d8a9aaf557e8df70494bd0cfe6f9180a",
     "afiliate/index.html": "071ae1908c699f66fcc4712ad71bc2713502fc12ce67fe7a53e938c5e2e0bb7e",
     "blog/10-anos-del-c189/index.html": "72f40d5162c3da5f31d7e980dff3827fd89598f301972569386bbd1a24ef55d7",
@@ -171,6 +171,7 @@
     "comunicados/conmemoracion-del-dia-latinoamericano-de-las-trabajadoras-del-hogar/index.html": "c116fa5e85ce192db23cf511b5d64ab4147c9386a4b755418fc247b2689649bf",
     "comunicados/convocatoria-en-linea-al-sector-empleador/index.html": "9a49f997d7804b971af9bd5f9bd857bd0394fa13376513e347bd6334c7999c45",
     "comunicados/creada-concertacion-regional-de-mujeres-por-un-trabajo-digno/index.html": "4fe53473387c9f01c0592daec170504976f0c007eee8a0b0f2d45e46384808ea",
+    "comunicados/dia-derechos-humanos-2026/index.html": "6f8d33b4ca462721efa06bd37a500e439709f71eaaac7c70a0389485bb9ff772",
     "comunicados/diagnostico/index.html": "139d2fd74dfba9e5b77007eeb8a0c54110547cd4cc4cec56f9a4999469b23abe",
     "comunicados/el-gran-ausente-ministerio-de-trabajo/index.html": "ab367db40d728d413f8ce3e3186e9feaa957d60cdc5d09a9dfb15bb761918ff5",
     "comunicados/nuestra-postura-dia-internacional-de-la-trabajadora-domestica/index.html": "c50009c1efeeec4a191695f9a5b93d406a96c7c1152d897cc9c57dc52b3b034c",
@@ -239,7 +240,7 @@
     "archive": 47,
     "blog": 51,
     "cendoc": 78,
-    "comunicados": 41,
+    "comunicados": 42,
     "pages": 11
   },
   "records": [
@@ -331,6 +332,35 @@
       "identifier": null,
       "attachments": [],
       "has_document": false,
+      "has_video": false
+    },
+    {
+      "slug": "dia-derechos-humanos-2026",
+      "title": "En el Día Internacional de los Derechos Humanos",
+      "local_route": "/comunicados/dia-derechos-humanos-2026/",
+      "collection": "comunicados",
+      "type": "post",
+      "body": "Comunicado completo en PDF Abrir en pestaña nueva",
+      "description": "ATRAHDOM y SITRADOM exigen trabajo digno, cuidados, paz y democracia para Guatemala en el Día Internacional de los Derechos Humanos, 10 de diciembre de 2026.",
+      "author": "ATRAHDOM; SITRADOM",
+      "institutions": "",
+      "date": "2026-12-10",
+      "categories": [
+        "Comunicados"
+      ],
+      "keywords": [
+        "derechos humanos",
+        "trabajo digno",
+        "cuidados",
+        "paz",
+        "democracia",
+        "Guatemala"
+      ],
+      "identifier": null,
+      "attachments": [
+        "assets/documents/dia-derechos-humanos-2026.pdf"
+      ],
+      "has_document": true,
       "has_video": false
     },
     {
