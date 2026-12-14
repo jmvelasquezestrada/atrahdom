@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from editorial_data import apply_editorial_overrides, load_editorial_config  # noqa: E402
 
-BASE = "https://www.atrahdom.org"
+BASE = "https://atrahdom.org"
 RECORDS = {
     "sitradom": "/sindicatos/sitradom/",
     "sitradomsa": "/sindicatos/sitradomsa/",

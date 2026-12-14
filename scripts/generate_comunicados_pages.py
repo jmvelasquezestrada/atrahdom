@@ -76,10 +76,10 @@ def citation_date(value: Any) -> str:
 
 def root_url(path: str) -> str:
     if not path:
-        return "https://www.atrahdom.org/assets/images/53748227-967265606800058-5365576087386456064-o-e1612201671497-8a4eddd06b.jpg"
+        return "https://atrahdom.org/assets/images/53748227-967265606800058-5365576087386456064-o-e1612201671497-8a4eddd06b.jpg"
     if path.startswith(("https://", "http://")):
         return path
-    return "https://www.atrahdom.org/" + path.lstrip("/")
+    return "https://atrahdom.org/" + path.lstrip("/")
 
 
 def get_content(post: dict[str, Any]) -> str:
@@ -170,7 +170,7 @@ def attachment_markup(post: dict[str, Any], body: str) -> str:
 def render_page(template: str, post: dict[str, Any], slug: str) -> str:
     title = str(post.get("title") or "Sin título")
     seo_title = str(post.get("editorial_seo_title") or title)
-    canonical = f"https://www.atrahdom.org/comunicados/{slug}/"
+    canonical = f"https://atrahdom.org/comunicados/{slug}/"
     body = get_content(post)
     if not body.strip():
         raise ValueError(f"No usable content for comunicado {slug}")
@@ -186,8 +186,8 @@ def render_page(template: str, post: dict[str, Any], slug: str) -> str:
         "@type": "Article",
         "headline": title,
         "description": description,
-        "publisher": {"@id": "https://www.atrahdom.org/#organization"},
-        "isPartOf": {"@id": "https://www.atrahdom.org/#website"},
+        "publisher": {"@id": "https://atrahdom.org/#organization"},
+        "isPartOf": {"@id": "https://atrahdom.org/#website"},
         "url": canonical,
         "mainEntityOfPage": canonical,
         "articleSection": "Comunicados",

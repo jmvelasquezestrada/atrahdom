@@ -170,7 +170,7 @@ Aplica estos criterios mínimos a las publicaciones de `/blog/`, `/cendoc/` y `/
 
 #### Metadatos, rastreo e integración
 
-- Conserva URL estables, legibles y coherentes con la arquitectura. Comprueba title, meta description y canonical absoluta con base pública preferida `https://www.atrahdom.org`, sin rutas locales o de prueba ni contradicciones entre URL, enlaces y metadatos.
+- Conserva URL estables, legibles y coherentes con la arquitectura. Comprueba title, meta description y canonical absoluta con base pública preferida `https://atrahdom.org`, sin rutas locales o de prueba ni contradicciones entre URL, enlaces y metadatos.
 - Revisa las directivas de indexación y su coherencia con robots.txt. No introduzcas noindex, bloqueos de rastreo o exclusiones sin justificación y autorización. No bloquees recursos necesarios para interpretar la página.
 - Comprueba Open Graph y Twitter/X: títulos, descripciones, URL e imágenes pertinentes y coherentes con el contenido real. No inventes datos ausentes para completar metadatos.
 - Usa tipos y propiedades de Schema.org adecuados a la fuente, con sintaxis válida y datos respaldados por la información visible. En Blog, considera artículos y su autoría y fecha documentadas; en CENDOC, la identificación y recuperación del documento, sin tratarlo automáticamente como noticia; en Comunicados, el asunto, fecha e institución reales. Adapta páginas institucionales, programas y otras secciones a su función, sin forzar esquemas.

@@ -239,7 +239,7 @@
       "tags": [],
       "parent": "",
       "pagination_source": "https://atrahdom.org/",
-      "canonical_url": "https://www.atrahdom.org/sindicatos/sitradom/",
+      "canonical_url": "https://atrahdom.org/sindicatos/sitradom/",
       "content_hash": "cbd151f3f0a793b3291f59d29876f8c66938c668b0d77d15aa3bec95c7c6ae7e",
       "media_count": 6,
       "attachment_count": 0,
@@ -264,7 +264,7 @@
   "posts": [
     {
       "original_url": "https://www.atrahdom.org/comunicados/dia-derechos-humanos-2026/",
-      "final_url": "https://www.atrahdom.org/comunicados/dia-derechos-humanos-2026/",
+      "final_url": "https://atrahdom.org/comunicados/dia-derechos-humanos-2026/",
       "type": "post",
       "title": "En el Día Internacional de los Derechos Humanos",
       "slug": "dia-derechos-humanos-2026",
@@ -283,7 +283,7 @@
         "Guatemala"
       ],
       "parent": "",
-      "canonical_url": "https://www.atrahdom.org/comunicados/dia-derechos-humanos-2026/",
+      "canonical_url": "https://atrahdom.org/comunicados/dia-derechos-humanos-2026/",
       "local_route": "/comunicados/dia-derechos-humanos-2026/",
       "content_file": "content/posts/dia-derechos-humanos-2026.html",
       "content_hash_local": "94494954137e9320639510c13cecf97b858cbe7fdb72a98328e61a27257c66f4",
@@ -304,7 +304,7 @@
       "editorial_citation_title": "En el Día Internacional de los Derechos Humanos: trabajo digno, cuidados, paz y democracia para Guatemala",
       "editorial_citation_author": "Asociación de Trabajadoras del Hogar, a Domicilio y de Maquila, & Sindicato de Trabajadoras Domésticas, de Maquila Nexas y Conexas",
       "editorial_citation_date": "2026, 10 de diciembre",
-      "editorial_citation_url": "https://www.atrahdom.org/assets/documents/dia-derechos-humanos-2026.pdf",
+      "editorial_citation_url": "https://atrahdom.org/assets/documents/dia-derechos-humanos-2026.pdf",
       "editorial_institutions": "",
       "editorial_identifier": null,
       "excerpt_html": "ATRAHDOM y SITRADOM exigen trabajo digno, cuidados, paz y democracia para Guatemala en el Día Internacional de los Derechos Humanos, 10 de diciembre de 2026.",
@@ -317,7 +317,7 @@
     },
     {
       "original_url": "https://www.atrahdom.org/comunicados/comunicado-ante-las-mentiras-del-mintrab-en-la-358-reunion-del-consejo-de-administracion-de-la-oit/",
-      "final_url": "https://www.atrahdom.org/comunicados/comunicado-ante-las-mentiras-del-mintrab-en-la-358-reunion-del-consejo-de-administracion-de-la-oit/",
+      "final_url": "https://atrahdom.org/comunicados/comunicado-ante-las-mentiras-del-mintrab-en-la-358-reunion-del-consejo-de-administracion-de-la-oit/",
       "type": "post",
       "title": "Comunicado ante las mentiras del MINTRAB en la 358.ª reunión del Consejo de Administración de la OIT",
       "slug": "comunicado-ante-las-mentiras-del-mintrab-en-la-358-reunion-del-consejo-de-administracion-de-la-oit",
@@ -336,7 +336,7 @@
         "358.ª reunión"
       ],
       "parent": "",
-      "canonical_url": "https://www.atrahdom.org/comunicados/comunicado-ante-las-mentiras-del-mintrab-en-la-358-reunion-del-consejo-de-administracion-de-la-oit/",
+      "canonical_url": "https://atrahdom.org/comunicados/comunicado-ante-las-mentiras-del-mintrab-en-la-358-reunion-del-consejo-de-administracion-de-la-oit/",
       "local_route": "/comunicados/comunicado-ante-las-mentiras-del-mintrab-en-la-358-reunion-del-consejo-de-administracion-de-la-oit/",
       "content_file": "content/posts/comunicado-ante-las-mentiras-del-mintrab-en-la-358-reunion-del-consejo-de-administracion-de-la-oit.html",
       "content_hash_local": "97842f4dc6e40bfd15b13ad0142b724abdb112cb7d80ee1632ee1ce2a0544644",
@@ -356,7 +356,7 @@
       "editorial_date": "2026-11-15",
       "editorial_citation_title": "Comunicado a la opinión pública nacional e internacional: la impunidad desmiente el discurso gubernamental ante la OIT",
       "editorial_citation_author": "Asociación de Trabajadoras del Hogar, a Domicilio y de Maquila, & Sindicato de Trabajadoras Domésticas",
-      "editorial_citation_url": "https://www.atrahdom.org/assets/documents/comunicado-ante-las-mentiras-del-mintrab-en-la-358-reunion-del-consejo-de-administracion-de-la-oit.pdf",
+      "editorial_citation_url": "https://atrahdom.org/assets/documents/comunicado-ante-las-mentiras-del-mintrab-en-la-358-reunion-del-consejo-de-administracion-de-la-oit.pdf",
       "editorial_institutions": "",
       "editorial_identifier": null,
       "excerpt_html": "La impunidad profundiza el temor, debilita la organización colectiva y obstaculiza el ejercicio de la libertad sindical de las mujeres.",
@@ -1679,7 +1679,7 @@
       "editorial_date": null,
       "editorial_institutions": "",
       "editorial_identifier": null,
-      "editorial_citation_url": "https://www.atrahdom.org/cendoc/diagnostico/"
+      "editorial_citation_url": "https://atrahdom.org/cendoc/diagnostico/"
     },
     {
       "original_url": "https://atrahdom.org/2011/02/12/presentaciones-2009-2010/",
@@ -1727,7 +1727,7 @@
       "editorial_date": null,
       "editorial_institutions": "",
       "editorial_identifier": null,
-      "editorial_citation_url": "https://www.atrahdom.org/cendoc/presentaciones-2009-2010/"
+      "editorial_citation_url": "https://atrahdom.org/cendoc/presentaciones-2009-2010/"
     },
     {
       "original_url": "https://atrahdom.org/2012/05/28/sitradomsa/",
@@ -1747,7 +1747,7 @@
       "tags": [],
       "parent": "",
       "pagination_source": "https://atrahdom.org/category/sitradomsa/",
-      "canonical_url": "https://www.atrahdom.org/sindicatos/sitradomsa/",
+      "canonical_url": "https://atrahdom.org/sindicatos/sitradomsa/",
       "content_hash": "5a24e3798f86a84f349fafc898408a4760aadae6fb6ee1a01b4e9f467c56b62f",
       "media_count": 7,
       "attachment_count": 2,
@@ -1787,7 +1787,7 @@
       "tags": [],
       "parent": "",
       "pagination_source": "https://atrahdom.org/category/sitradomsa/",
-      "canonical_url": "https://www.atrahdom.org/sindicatos/nuevo-sindicato-de-trabajadoras-domesticas-similares-y-a-cuenta-propia-sitradomsa/",
+      "canonical_url": "https://atrahdom.org/sindicatos/nuevo-sindicato-de-trabajadoras-domesticas-similares-y-a-cuenta-propia-sitradomsa/",
       "content_hash": "201e307b77c31c472225ec58462a7e2e334d8fe8885e38407a09f7599071f76e",
       "media_count": 6,
       "attachment_count": 0,
@@ -4952,7 +4952,7 @@
       "tags": [],
       "parent": "",
       "pagination_source": "https://atrahdom.org/category/blog/page/3/",
-      "canonical_url": "https://www.atrahdom.org/sindicatos/sindicato-de-trabajadoras-domesticas-de-maquila-nexas-y-conexas-sitradom/",
+      "canonical_url": "https://atrahdom.org/sindicatos/sindicato-de-trabajadoras-domesticas-de-maquila-nexas-y-conexas-sitradom/",
       "content_hash": "526f777117d9b7267a1677904f40a60ebe83e2ec75730c9b7c5919366979a7c5",
       "media_count": 6,
       "attachment_count": 0,
@@ -8472,7 +8472,7 @@
           "title": "Primera Acta Constitutiva del SITRADOMSA",
           "description": "Borrador inicial discutido durante la primera asamblea del sindicato.",
           "year": "2011",
-          "url": "https://www.atrahdom.org/assets/documents/primera-acta-constitutiva-sitradomsa.pdf",
+          "url": "https://atrahdom.org/assets/documents/primera-acta-constitutiva-sitradomsa.pdf",
           "citation_title": "Primera acta constitutiva del SITRADOMSA",
           "citation_note": "Borrador inicial"
         },
@@ -8480,7 +8480,7 @@
           "title": "Primera ACTA LEGAL SITRADOMSA 2011",
           "description": "Acta constitutiva validada por el Ministerio de Trabajo y Previsión Social en 2011.",
           "year": "2011",
-          "url": "https://www.atrahdom.org/assets/documents/Primera%20ACTA%20LEGAL%20SITRADOMSA%202011.pdf",
+          "url": "https://atrahdom.org/assets/documents/Primera%20ACTA%20LEGAL%20SITRADOMSA%202011.pdf",
           "citation_title": "Primera acta legal SITRADOMSA 2011",
           "citation_note": "Acta validada"
         }
@@ -8498,7 +8498,7 @@
       ],
       "tags": [],
       "local_route": "/cendoc/revista-sindical-sitradom/",
-      "canonical_url": "https://www.atrahdom.org/cendoc/revista-sindical-sitradom/",
+      "canonical_url": "https://atrahdom.org/cendoc/revista-sindical-sitradom/",
       "content_html": "",
       "excerpt_html": "<p>Revista Sindical SITRADOM.</p>",
       "featured_image": "",
@@ -8516,7 +8516,7 @@
     },
     {
       "original_url": "https://www.atrahdom.org/comunicados/comunicado-dia-internacional-alimentacion-2026/",
-      "final_url": "https://www.atrahdom.org/comunicados/comunicado-dia-internacional-alimentacion-2026/",
+      "final_url": "https://atrahdom.org/comunicados/comunicado-dia-internacional-alimentacion-2026/",
       "type": "post",
       "title": "Comunicado en el Día Internacional de la Alimentación, 2026.",
       "slug": "comunicado-dia-internacional-alimentacion-2026",
@@ -8528,7 +8528,7 @@
       ],
       "tags": [],
       "parent": "",
-      "canonical_url": "https://www.atrahdom.org/comunicados/comunicado-dia-internacional-alimentacion-2026/",
+      "canonical_url": "https://atrahdom.org/comunicados/comunicado-dia-internacional-alimentacion-2026/",
       "local_route": "/comunicados/comunicado-dia-internacional-alimentacion-2026/",
       "content_file": "content/posts/comunicado-dia-internacional-alimentacion-2026.html",
       "content_hash_local": "2efe6cf097613b1d29639abcd2bd70ba2b93cf072a1e823e6978d42467aa9708",
@@ -8562,7 +8562,7 @@
       ],
       "tags": [],
       "parent": "",
-      "canonical_url": "https://www.atrahdom.org/comunicados/comunicado-20-de-octubre-de-2026/",
+      "canonical_url": "https://atrahdom.org/comunicados/comunicado-20-de-octubre-de-2026/",
       "local_route": "/comunicados/comunicado-20-de-octubre-de-2026/",
       "content_file": "content/posts/comunicado-20-de-octubre-de-2026.html",
       "content_hash_local": "2efe6cf097613b1d29639abcd2bd70ba2b93cf072a1e823e6978d42467aa9708",
@@ -8586,7 +8586,7 @@
     },
     {
       "original_url": "https://www.atrahdom.org/comunicados/conmemoracion-del-dia-internacional-de-los-cuidados-2026/",
-      "final_url": "https://www.atrahdom.org/comunicados/conmemoracion-del-dia-internacional-de-los-cuidados-2026/",
+      "final_url": "https://atrahdom.org/comunicados/conmemoracion-del-dia-internacional-de-los-cuidados-2026/",
       "type": "post",
       "title": "Conmemoración del Día Internacional de los Cuidados, 2026",
       "slug": "conmemoracion-del-dia-internacional-de-los-cuidados-2026",
@@ -8598,7 +8598,7 @@
       ],
       "tags": [],
       "parent": "",
-      "canonical_url": "https://www.atrahdom.org/comunicados/conmemoracion-del-dia-internacional-de-los-cuidados-2026/",
+      "canonical_url": "https://atrahdom.org/comunicados/conmemoracion-del-dia-internacional-de-los-cuidados-2026/",
       "local_route": "/comunicados/conmemoracion-del-dia-internacional-de-los-cuidados-2026/",
       "content_file": "content/posts/conmemoracion-del-dia-internacional-de-los-cuidados-2026.html",
       "content_hash_local": "2efe6cf097613b1d29639abcd2bd70ba2b93cf072a1e823e6978d42467aa9708",

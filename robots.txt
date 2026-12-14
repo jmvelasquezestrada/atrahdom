@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.atrahdom.org/sitemap.xml
+Sitemap: https://atrahdom.org/sitemap.xml

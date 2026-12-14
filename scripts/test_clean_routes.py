@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
-BASE="https://www.atrahdom.org"
+BASE="https://atrahdom.org"
 ROUTES={
     "sitradom":"/sindicatos/sitradom/",
     "sitradomsa":"/sindicatos/sitradomsa/",

@@ -51,7 +51,7 @@ for(const [slug,title] of [['diagnostico','Diagnóstico'],['presentaciones-2009-
  assert(!fs.readFileSync('comunicados/index.html','utf8').includes(`/comunicados/${slug}/`),`${slug} must not be listed in Comunicados`);
  const cendocPage=fs.readFileSync(`cendoc/${slug}/index.html`,'utf8');
  const citation=cendocPage.match(/<div class="citation-block">[\s\S]*?<\/div>/)?.[0]||'';
- assert(citation.includes(`href="https://www.atrahdom.org/cendoc/${slug}/"`),`${slug} suggested citation must link to its recovery URL`);
+ assert(citation.includes(`href="https://atrahdom.org/cendoc/${slug}/"`),`${slug} suggested citation must link to its recovery URL`);
 }
 has('Donar','donar');has('Quiénes somos','quienes-somos');
 assert.equal(S.search(index.records,'zzzauditoria8090').length,0);

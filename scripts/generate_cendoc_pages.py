@@ -119,10 +119,10 @@ def date_sort_key(value: str) -> int:
 
 def root_url(value: str) -> str:
     if not value:
-        return "https://www.atrahdom.org/assets/images/53748227-967265606800058-5365576087386456064-o-e1612201671497-8a4eddd06b.jpg"
+        return "https://atrahdom.org/assets/images/53748227-967265606800058-5365576087386456064-o-e1612201671497-8a4eddd06b.jpg"
     if value.startswith(("https://", "http://")):
         return value
-    return "https://www.atrahdom.org/" + value.lstrip("/")
+    return "https://atrahdom.org/" + value.lstrip("/")
 
 
 def image_of(post: dict[str, Any]) -> str:
@@ -266,7 +266,7 @@ def sidebar(post: dict[str, Any], categories: list[str], slug: str) -> str:
         citation_author += "."
     date = date_of(post)
     title = str(post.get("title") or "Sin título")
-    recovery_url = f"https://www.atrahdom.org/cendoc/{slug}/"
+    recovery_url = f"https://atrahdom.org/cendoc/{slug}/"
     parts = [f'<p><strong>Tipo:</strong><br>{html.escape(str(post.get("editorial_type") or "Publicación"))}</p>']
     if author:
         parts.append(f'<p><strong>Autoría:</strong><br>{html.escape(author)}</p>')
@@ -482,7 +482,7 @@ def render_page(template: str, post: dict[str, Any], categories: list[str], all_
     excerpt = plain_text(post.get("excerpt_html") or "") or plain_text(body)
     description = excerpt[:180].rstrip()
     image = "" if post.get("editorial_remove_social_image") else root_url(image_of(post))
-    canonical = f"https://www.atrahdom.org/cendoc/{slug}/"
+    canonical = f"https://atrahdom.org/cendoc/{slug}/"
     seo_title = str(post.get("editorial_seo_title") or f"{title} | Centro de Documentación Digital (CENDOC) | ATRAHDOM")
     values = {
         "TITLE": html.escape(title),
